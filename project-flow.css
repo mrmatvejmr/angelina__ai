@@ -1,0 +1,19 @@
+.project-flow{margin:0 0 20px;display:grid;gap:14px}.project-flow label{display:grid;gap:6px}.project-flow input,.project-flow select{width:100%;padding:12px;border:1px solid #d5c9e8;border-radius:10px;background:white;color:#211a35;font:inherit}.flow-stepper{display:flex;gap:8px;flex-wrap:wrap}.flow-stepper button{border:1px solid #d9c8f6;border-radius:12px;background:#f7f3ff;color:#4e337b;padding:10px;font:inherit}.flow-stepper button[aria-current=step]{background:#7047d7;color:white}.flow-card{border:1px solid #d8c6f4;border-radius:16px;padding:16px}.flow-notice{background:#fff4d8;padding:12px;border-radius:10px}#flow-warnings{padding:12px;background:#f8f2ff;border-radius:10px}
+.project-flow,.project-flow *,.fg *{min-width:0;overflow-wrap:anywhere;box-sizing:border-box}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fg label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.fg :is(input,textarea,select){width:100%;padding:12px;border:1px solid #dcd7ed;border-radius:12px;background:#fff;color:#25203a;font:400 16px Manrope,sans-serif}
+.flow-stepper button{flex:1;font-size:14px;padding:12px 4px}
+.flow-stepper .current{background:#7047d7;color:#fff}
+.flow-card,#flow-warnings{display:grid;gap:12px}
+.criterion{border-top:1px solid #ebe6f5;padding-top:9px;font-size:14px}
+.criterion small{display:block;margin-top:3px}
+.pass{color:#176550}.warn{color:#974912}.score{color:#6641ca;font-size:19px}
+.meter{height:6px;background:#ede9f7;border-radius:6px}.meter i{display:block;height:100%;background:linear-gradient(90deg,#ae91ff,#7047d7);border-radius:6px}
+.figures{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}.figures b{display:block;font-size:20px}
+.fix{background:#fff8e9;color:#754216;padding:12px;border-radius:12px;display:grid;justify-items:start}
+summary{cursor:pointer;color:#5933ad;font-weight:700;padding:12px 0}
+.project-flow button,.flow-card button{white-space:normal;height:auto}
+body:has(#stop) section{padding-bottom:95px}
+@media(max-width:720px){.fg{grid-template-columns:1fr}.flow-stepper{display:grid;grid-template-columns:1fr 1fr}.project-flow{padding:14px}.flow-stepper button{font-size:13px}}
+.project-flow .fg small{display:block;margin-bottom:4px}
